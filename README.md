@@ -80,16 +80,6 @@ A comprehensive C++ queue management system that simulates real-world service qu
 
 
 
-##  Potential Enhancements
-
-- **Priority Queue** — VIP or emergency clients  
-- **Multi-server Support** — Multiple service counters  
-- **Database Integration** — Persistent queue storage  
-- **Web Interface** — Remote queue monitoring  
-- **Mobile App** — Client-side queue tracking  
-
-
-
 ##  License
 
 **MIT License** — Free for educational and commercial use.
