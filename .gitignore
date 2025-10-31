@@ -1,0 +1,81 @@
+# Visual Studio 2022 Build Outputs
+[Bb]in/
+[Oo]bj/
+[Oo]ut/
+[Bb]uild/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+
+# Visual Studio 2022 Files
+.vs/
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+*.sln
+*.suo
+*.sdf
+*.opensdf
+*.db
+*.opendb
+
+# Visual Studio Code (if using both)
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# Compiled executables
+*.exe
+*.dll
+*.lib
+*.exp
+*.pdb
+*.ilk
+*.ipdb
+*.iobj
+
+# Debug files
+*.pch
+*.idb
+*.tlb
+*.tlh
+*.tmp
+*.log
+*.db
+
+# IntelliSense files
+*.ncb
+*.aps
+
+# Package and deployment files
+*.ps1
+*.psm1
+*.pubxml
+*.publishproj
+
+# Local user-specific files
+*.user
+*.userosscache
+
+# Backup files
+*~
+*.backup
+*.bak
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# CMake (if using)
+[Cc]make/
+[Cc]ache/
+*.cmake
+!CMakeLists.txt
